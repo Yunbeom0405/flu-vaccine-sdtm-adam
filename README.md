@@ -34,7 +34,7 @@ ADaM notes:
 | SDTM SAS vs R | 15 datasets, all match |
 | ADaM SAS vs R | 5 datasets, all match |
 | TLF SAS vs R | 4 tables, all match |
-| Pinnacle 21 SDTM (with define.xml) | 0 errors, 0 rejects, 45 warning types |
+| Pinnacle 21 SDTM (with define.xml) | 0 errors, 0 rejects, 41 warning types |
 | Pinnacle 21 ADaM (with define.xml) | 0 errors, 1 warning type (ADAE) + not-validated notes for SDTM-only datasets |
 
 - QC findings: [docs/QC-LOG.md](docs/QC-LOG.md)
@@ -77,7 +77,7 @@ Community edition, engine FDA 2508.1, SDTM-IG 3.4 and ADaM-IG 1.3. MedDRA and SN
 
 ```
 data/raw/      generated raw CSVs (not committed)
-data/derived/  SDTM and ADaM datasets from the SAS programs
+data/derived/  SDTM and ADaM datasets from the SAS programs (not committed)
 sas/           production programs: sdtm/, adam/, tlf/, macros/
 r/             independent QC programs: sdtm/, adam/, tlf/
 python/        raw data generator, spec builders, define.xml builder
